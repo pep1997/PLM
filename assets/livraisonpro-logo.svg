@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="PLM LivraisonPro">
+  <!-- Icône PLM LivraisonPro : le colis avec sa bande de scotch, le P en épingle de carte. -->
+  <rect width="64" height="64" rx="12" fill="#1F2933"/>
+  <rect x="27" y="0" width="10" height="20" fill="#F26B1F"/>
+  <g transform="translate(20 17) scale(.3)">
+    <path fill="#F26B1F" fill-rule="evenodd" d="M0 0H50A36 36 0 0 1 50 72H24V104L12 120L0 104Z M24 22H48A14 14 0 0 1 48 50H24Z"/>
+  </g>
+</svg>

@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="PLM Boissons">
+  <!-- Icône PLM Boissons (app, onglet, APK) : le casier ajouré du logo B3, avec le P en bouteille renversée. -->
+  <rect width="64" height="64" rx="12" fill="#1F2933"/>
+  <rect x="24" y="5" width="16" height="4" rx="2" fill="#FFFFFF"/>
+  <g transform="translate(22 13) scale(.27)">
+    <path fill="#FFFFFF" fill-rule="evenodd" d="M0 0H50A36 36 0 0 1 50 72H40Q24 76 24 92V106H0Z M24 22H48A14 14 0 0 1 48 50H24Z"/>
+    <rect x="-3" y="106" width="30" height="14" rx="2" fill="#D9932B"/>
+  </g>
+  <g fill="#FFFFFF" fill-opacity=".9">
+    <rect x="9" y="50" width="13" height="5" rx="2.5"/><rect x="25.5" y="50" width="13" height="5" rx="2.5"/><rect x="42" y="50" width="13" height="5" rx="2.5"/>
+  </g>
+</svg>
