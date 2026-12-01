@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+<defs>
+<linearGradient id="fond" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#147a61"/><stop offset="1" stop-color="#0a4235"/></linearGradient>
+<linearGradient id="peau" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fbf9f4"/><stop offset="1" stop-color="#ebe5d8"/></linearGradient>
+<linearGradient id="oreille" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#d7e7df"/><stop offset="1" stop-color="#b9d3c7"/></linearGradient>
+<linearGradient id="tag" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f9c566"/><stop offset="1" stop-color="#e58c17"/></linearGradient>
+</defs>
+<rect width="64" height="64" rx="14" fill="url(#fond)"/>
+<g transform="translate(-2.6 -3.4)">
+<!-- tête et trompe, d'un seul trait ; la trompe s'enroule vers l'avant -->
+<path fill="url(#peau)" d="M22.5 35C20 27 21 17.5 27 12.6C33.4 7.4 44.2 9.2 47.4 17.6C49.6 23.4 48.8 29.6 47 34.6C46.4 40.2 47.4 44.6 50.8 46.8C52.8 48 54.8 47.2 55.4 45.2L58 46C57.2 50.2 52.8 52.4 49.2 50.6C43.8 47.8 41.6 42.4 41 37.6C38 39.8 33 40.6 29.2 39.6C26.2 38.8 23.8 37.2 22.5 35Z"/>
+<!-- oreille posée sur la tête -->
+<path fill="url(#oreille)" stroke="#fbf9f4" stroke-width="1.2" d="M28.5 15.5C20.5 13.6 14.6 19.4 14.6 27.2C14.6 34.6 19.6 39.6 25.8 38.6C29 38.1 31 35.6 31 32.4V19.2C31 17.2 30.2 15.9 28.5 15.5Z"/>
+<!-- œil, défense -->
+<circle cx="38.8" cy="22.2" r="1.9" fill="#0a4235"/>
+<circle cx="39.4" cy="21.6" r=".55" fill="#fff"/>
+<path d="M41.6 37.8C42.6 40.6 45 42.2 47.2 41.8" fill="none" stroke="#ddd5c2" stroke-width="2.1" stroke-linecap="round"/>
+<!-- le fil et l'étiquette tendue par la trompe -->
+<path d="M56.9 47.2C57.6 49 57.6 50.8 56.9 52.4" fill="none" stroke="#fbf9f4" stroke-width="1.1" stroke-linecap="round"/>
+<g transform="rotate(-16 54 56.5)">
+<path d="M46.6 52.4H55.4L59.6 56.5L55.4 60.6H46.6A2 2 0 0 1 44.6 58.6V54.4A2 2 0 0 1 46.6 52.4Z" fill="url(#tag)"/>
+<circle cx="55.6" cy="56.5" r="1.15" fill="#0a4235"/>
+<rect x="46.6" y="55.4" width="5.6" height="1.1" rx=".55" fill="#0a4235" opacity=".45"/>
+<rect x="46.6" y="57.4" width="3.6" height="1.1" rx=".55" fill="#0a4235" opacity=".3"/>
+</g>
+</g>
+</svg>
