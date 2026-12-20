@@ -789,12 +789,122 @@
      2560,
      3840
     ]
+   },
+   "ecole/63-telephones": {
+    "largeur": 4500,
+    "hauteur": 2813,
+    "largeurs": [
+     640,
+     1280,
+     1920,
+     2560,
+     3840
+    ]
+   },
+   "ecole/54-bulletins": {
+    "largeur": 4500,
+    "hauteur": 2813,
+    "largeurs": [
+     640,
+     1280,
+     1920,
+     2560,
+     3840
+    ]
+   },
+   "ecole/55-bulletin": {
+    "largeur": 4500,
+    "hauteur": 2813,
+    "largeurs": [
+     640,
+     1280,
+     1920,
+     2560,
+     3840
+    ]
+   },
+   "ecole/53-notes": {
+    "largeur": 4500,
+    "hauteur": 2813,
+    "largeurs": [
+     640,
+     1280,
+     1920,
+     2560,
+     3840
+    ]
+   },
+   "ecole/56-emploi-du-temps": {
+    "largeur": 4500,
+    "hauteur": 2813,
+    "largeurs": [
+     640,
+     1280,
+     1920,
+     2560,
+     3840
+    ]
+   },
+   "ecole/58-appel": {
+    "largeur": 4500,
+    "hauteur": 2813,
+    "largeurs": [
+     640,
+     1280,
+     1920,
+     2560,
+     3840
+    ]
+   },
+   "ecole/57-scolarite": {
+    "largeur": 4500,
+    "hauteur": 2813,
+    "largeurs": [
+     640,
+     1280,
+     1920,
+     2560,
+     3840
+    ]
+   },
+   "ecole/57b-impayes": {
+    "largeur": 4500,
+    "hauteur": 2813,
+    "largeurs": [
+     640,
+     1280,
+     1920,
+     2560,
+     3840
+    ]
+   },
+   "ecole/62-pointage": {
+    "largeur": 4500,
+    "hauteur": 2813,
+    "largeurs": [
+     640,
+     1280,
+     1920,
+     2560,
+     3840
+    ]
+   },
+   "ecole/59-statistiques": {
+    "largeur": 4500,
+    "hauteur": 2813,
+    "largeurs": [
+     640,
+     1280,
+     1920,
+     2560,
+     3840
+    ]
    }
   },
   "video": {
    "largeur": 3840,
    "hauteur": 2160,
-   "duree": 35.2
+   "duree": 39.6
   }
  },
  "compta": {
