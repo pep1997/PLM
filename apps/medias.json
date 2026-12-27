@@ -3,7 +3,7 @@
   "images": {
    "restaurant/03-caisse": {
     "largeur": 4500,
-    "hauteur": 4299,
+    "hauteur": 4353,
     "largeurs": [
      640,
      1280,
@@ -144,7 +144,7 @@
    },
    "maquis/05-ardoises": {
     "largeur": 4500,
-    "hauteur": 2859,
+    "hauteur": 2820,
     "largeurs": [
      640,
      1280,
@@ -177,7 +177,7 @@
    },
    "maquis/14-rentabilite-mois": {
     "largeur": 4500,
-    "hauteur": 2379,
+    "hauteur": 2139,
     "largeurs": [
      640,
      1280,
@@ -230,7 +230,7 @@
   "images": {
    "hotel/03-planning-chambres": {
     "largeur": 4500,
-    "hauteur": 4341,
+    "hauteur": 4500,
     "largeurs": [
      640,
      1280,
@@ -241,7 +241,7 @@
    },
    "hotel/02-reception": {
     "largeur": 4500,
-    "hauteur": 3864,
+    "hauteur": 4281,
     "largeurs": [
      640,
      1280,
@@ -263,7 +263,7 @@
    },
    "hotel/09-debiteurs": {
     "largeur": 4500,
-    "hauteur": 3273,
+    "hauteur": 3384,
     "largeurs": [
      640,
      1280,
@@ -274,7 +274,7 @@
    },
    "hotel/16-rentabilite-mois": {
     "largeur": 4500,
-    "hauteur": 2379,
+    "hauteur": 2139,
     "largeurs": [
      640,
      1280,
@@ -285,7 +285,7 @@
    },
    "hotel/13-caisse": {
     "largeur": 4500,
-    "hauteur": 3933,
+    "hauteur": 4500,
     "largeurs": [
      640,
      1280,
@@ -316,7 +316,7 @@
   "images": {
    "depot/04-casiers": {
     "largeur": 4500,
-    "hauteur": 4086,
+    "hauteur": 4191,
     "largeurs": [
      640,
      1280,
@@ -338,7 +338,7 @@
    },
    "depot/03-caisse": {
     "largeur": 4500,
-    "hauteur": 2958,
+    "hauteur": 3024,
     "largeurs": [
      640,
      1280,
@@ -359,14 +359,14 @@
     ]
    },
    "depot/28-reservations": {
-    "largeur": 4344,
-    "hauteur": 1239,
+    "largeur": 3624,
+    "hauteur": 1482,
     "largeurs": [
      640,
      1280,
      1920,
      2560,
-     3840
+     3624
     ]
    },
    "depot/27-reservation": {
@@ -424,7 +424,7 @@
   "images": {
    "commerce/26-choix-metier": {
     "largeur": 4500,
-    "hauteur": 3510,
+    "hauteur": 3708,
     "largeurs": [
      640,
      1280,
@@ -446,7 +446,7 @@
    },
    "commerce/10-codes-barres": {
     "largeur": 4500,
-    "hauteur": 3489,
+    "hauteur": 4014,
     "largeurs": [
      640,
      1280,
@@ -478,14 +478,14 @@
     ]
    },
    "commerce/28-reservations": {
-    "largeur": 4344,
-    "hauteur": 1239,
+    "largeur": 3624,
+    "hauteur": 1482,
     "largeurs": [
      640,
      1280,
      1920,
      2560,
-     3840
+     3624
     ]
    },
    "commerce/27-reservation": {
@@ -554,7 +554,7 @@
    },
    "stock/06-achats": {
     "largeur": 4500,
-    "hauteur": 3702,
+    "hauteur": 3759,
     "largeurs": [
      640,
      1280,
@@ -564,14 +564,14 @@
     ]
    },
    "stock/28-reservations": {
-    "largeur": 4344,
-    "hauteur": 1239,
+    "largeur": 3624,
+    "hauteur": 1482,
     "largeurs": [
      640,
      1280,
      1920,
      2560,
-     3840
+     3624
     ]
    },
    "stock/29-compte-client": {
@@ -598,7 +598,7 @@
    },
    "stock/14-rentabilite-mois": {
     "largeur": 4500,
-    "hauteur": 2379,
+    "hauteur": 2139,
     "largeurs": [
      640,
      1280,
@@ -629,7 +629,7 @@
   "images": {
    "clinique/14-profil-etablissement": {
     "largeur": 4500,
-    "hauteur": 2940,
+    "hauteur": 3555,
     "largeurs": [
      640,
      1280,
@@ -640,7 +640,7 @@
    },
    "clinique/04-dossier-patient": {
     "largeur": 4500,
-    "hauteur": 2820,
+    "hauteur": 3105,
     "largeurs": [
      640,
      1280,
@@ -651,7 +651,7 @@
    },
    "clinique/07-salle-attente": {
     "largeur": 4500,
-    "hauteur": 2820,
+    "hauteur": 3105,
     "largeurs": [
      640,
      1280,
@@ -673,7 +673,7 @@
    },
    "clinique/17-rentabilite-mois": {
     "largeur": 4500,
-    "hauteur": 2388,
+    "hauteur": 2148,
     "largeurs": [
      640,
      1280,
@@ -1008,7 +1008,7 @@
    },
    "residence/05-fiche-sejour": {
     "largeur": 4500,
-    "hauteur": 3000,
+    "hauteur": 3192,
     "largeurs": [
      640,
      1280,
@@ -1074,7 +1074,7 @@
    },
    "residence/01-carte-des-biens": {
     "largeur": 4500,
-    "hauteur": 3000,
+    "hauteur": 3192,
     "largeurs": [
      640,
      1280,
@@ -1085,7 +1085,7 @@
    },
    "residence/18-carte-3d": {
     "largeur": 4500,
-    "hauteur": 3831,
+    "hauteur": 3996,
     "largeurs": [
      640,
      1280,
@@ -1096,7 +1096,7 @@
    },
    "residence/13-fiche-lotissement": {
     "largeur": 4500,
-    "hauteur": 3000,
+    "hauteur": 3192,
     "largeurs": [
      640,
      1280,
@@ -1118,7 +1118,7 @@
    },
    "residence/16-vente-terrain": {
     "largeur": 4500,
-    "hauteur": 3000,
+    "hauteur": 3192,
     "largeurs": [
      640,
      1280,
@@ -1129,7 +1129,7 @@
    },
    "residence/02-planning-meuble": {
     "largeur": 4500,
-    "hauteur": 3000,
+    "hauteur": 3192,
     "largeurs": [
      640,
      1280,
@@ -1140,7 +1140,7 @@
    },
    "residence/04-loyers-du-mois": {
     "largeur": 4500,
-    "hauteur": 3000,
+    "hauteur": 3192,
     "largeurs": [
      640,
      1280,
@@ -1151,7 +1151,7 @@
    },
    "residence/03-accueil": {
     "largeur": 4500,
-    "hauteur": 3318,
+    "hauteur": 3684,
     "largeurs": [
      640,
      1280,
