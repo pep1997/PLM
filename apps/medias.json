@@ -3,7 +3,7 @@
   "images": {
    "restaurant/03-caisse": {
     "largeur": 4500,
-    "hauteur": 4353,
+    "hauteur": 4197,
     "largeurs": [
      640,
      1280,
@@ -14,7 +14,7 @@
    },
    "restaurant/31-statistiques-ventes": {
     "largeur": 4500,
-    "hauteur": 4500,
+    "hauteur": 4371,
     "largeurs": [
      640,
      1280,
@@ -241,7 +241,7 @@
    },
    "hotel/02-reception": {
     "largeur": 4500,
-    "hauteur": 4281,
+    "hauteur": 4125,
     "largeurs": [
      640,
      1280,
